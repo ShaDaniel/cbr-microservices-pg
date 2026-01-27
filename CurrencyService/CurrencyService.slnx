@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/Main/">
+    <Project Path="Main/Entities/Entities.csproj" Id="4f55fc3f-32d0-40f1-a56e-8634931c42a2" />
+    <Project Path="Main/Infrastructure/Infrastructure.csproj" Id="59fe3736-43a8-4dfe-8091-1f3e308d488f" />
+    <Project Path="Main/Services/Services.csproj" Id="6309a997-502d-429c-880b-36a58f467f5b" />
+  </Folder>
+  <Folder Name="/Api/">
+    <Project Path="Api/CurrencyService.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path="Directory.Packages.props" />
+  </Folder>
+
+</Solution>

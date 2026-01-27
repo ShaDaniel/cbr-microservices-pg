@@ -1,0 +1,26 @@
+# top-most .editorconfig file
+root = true
+
+[*]
+# Indentation settings for all file types
+indent_style = space
+indent_size = 4
+trim_trailing_whitespace = true
+insert_final_newline = true
+end_of_line = crlf
+charset = utf-8
+
+[*.cs]
+# C# specific settings (overrides global settings)
+indent_size = 4
+csharp_indent_braces = false
+csharp_new_line_before_open_brace = all
+csharp_style_namespace_declarations = file_scoped:error
+
+[*.{vb,cpp}]
+# Visual Basic and C++ specific settings
+indent_size = 4
+
+[*.{json,yaml}]
+# JSON and YAML files use 2 spaces for indentation
+indent_size = 2
